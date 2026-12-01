@@ -4,7 +4,7 @@ This is a beginner-friendly Excel project involving product dataset analysis usi
 
 Excel Functions Practised:
 
-1. Aggregate Functions:
+Aggregate Functions:
 
 SUM - To calculate total price.
 
@@ -16,7 +16,7 @@ MIN – To find the minimum price.
 
 MAX – To find the maximum price.
 
-2. Conditional Functions:
+Conditional Functions:
 
 IF – To categorize products based on price.
 
@@ -24,7 +24,7 @@ SUMIF – To calculate the total price of Electronics products.
 
 COUNTIF – To count products priced below $100.
 
-3. Text Functions:
+Text Functions:
 
 LEFT – To extract the first two characters from Product ID.
 
