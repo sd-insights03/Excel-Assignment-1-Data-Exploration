@@ -1,6 +1,6 @@
 # Excel-Assignment-1-Data-Exploration
 About the project:
-Excel project involving product dataset analysis using basic Excel functions and formulas.
+This is a beginner-friendly Excel project involving product dataset analysis using basic Excel functions and formulas.
 
 Excel Functions Practised:
 
